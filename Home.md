@@ -18,3 +18,4 @@ Welcome to the b3603 wiki!
  * Current limit
  * Shutdown output
 * Over voltage protection, set a higher voltage to shutdown the system if that voltage is reached
+* Watchdog and shutdown output if the software crashes for some reason
