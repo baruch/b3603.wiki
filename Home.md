@@ -11,7 +11,6 @@ Welcome to the b3603 wiki!
 * Set max current
 * Read voltage, current and CC/CV status
 * Read input voltage (detect when constant current has reached dc input limit)
-* Periodic turn on/off
 * Default off at startup, ability to change that
 * Lock keys from the serial (timeout to unlock or unlock command)
 * Constant current actions:
